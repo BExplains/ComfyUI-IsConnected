@@ -1,0 +1,17 @@
+[project]
+name = "bexplains-isconnected"
+version = "1.0.0"
+description = "Check whether an optional ComfyUI input has a value."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+classifiers = ["Operating System :: OS Independent"]
+
+[project.urls]
+Repository = "https://github.com/BExplains/ComfyUI-IsConnected"
+"Bug Tracker" = "https://github.com/BExplains/ComfyUI-IsConnected/issues"
+
+[tool.comfy]
+PublisherId = "bexplains"
+DisplayName = "BExplains IsConnected"
